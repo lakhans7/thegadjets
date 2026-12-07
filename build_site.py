@@ -51,7 +51,7 @@ for cat, ps in groups.items():
     cards = []
     for p in ps:
         cards.append(f"""
-      <article class="card">
+      <article class="card" id="p{p['id']}">
         <img src="img/p{p['id']}.jpg" alt="{e(p['name'])}" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>{e(p['name'])}</h3>
@@ -119,6 +119,8 @@ page = f"""<!DOCTYPE html>
   .info div {{ background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }}
   .info h2 {{ font-size:18px; margin:0 0 8px; }}
   .info p {{ margin:0 0 8px; font-size:14.5px; color:#33373f; }}
+  .card:target {{ outline:3px solid var(--accent); box-shadow:0 0 0 8px rgba(255,106,43,.18); }}
+  .card {{ scroll-margin-top:76px; }}
   footer {{ border-top:1px solid var(--line); padding:24px 0 40px; font-size:13px; color:var(--muted); }}
 </style>
 </head>

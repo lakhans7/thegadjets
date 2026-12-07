@@ -46,6 +46,8 @@
   .info div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
   .info h2 { font-size:18px; margin:0 0 8px; }
   .info p { margin:0 0 8px; font-size:14.5px; color:#33373f; }
+  .card:target { outline:3px solid var(--accent); box-shadow:0 0 0 8px rgba(255,106,43,.18); }
+  .card { scroll-margin-top:76px; }
   footer { border-top:1px solid var(--line); padding:24px 0 40px; font-size:13px; color:var(--muted); }
 </style>
 </head>
@@ -73,7 +75,7 @@
   <section class="cat" id="kitchen">
     <h2>Kitchen</h2>
     <div class="grid">
-      <article class="card">
+      <article class="card" id="p49">
         <img src="img/p49.jpg" alt="KENT Instant Egg Boiler" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>KENT Instant Egg Boiler</h3>
@@ -82,7 +84,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B0791GQRPF/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p106">
         <img src="img/p106.jpg" alt="Ganesh 14-in-1 Vegetable Slicer &amp; Chopper" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Ganesh 14-in-1 Vegetable Slicer &amp; Chopper</h3>
@@ -91,7 +93,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B01BVDS1BE/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p439">
         <img src="img/p439.jpg" alt="AGARO Rechargeable Mini Chopper" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>AGARO Rechargeable Mini Chopper</h3>
@@ -100,7 +102,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B0C897PVVM/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p7">
         <img src="img/p7.jpg" alt="Ganesh Hand Press Juicer" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Ganesh Hand Press Juicer</h3>
@@ -109,7 +111,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B01M0GLQ4L/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p107">
         <img src="img/p107.jpg" alt="KENT Atta &amp; Bread Maker" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>KENT Atta &amp; Bread Maker</h3>
@@ -123,7 +125,7 @@
   <section class="cat" id="home-cleaning">
     <h2>Home &amp; Cleaning</h2>
     <div class="grid">
-      <article class="card">
+      <article class="card" id="p70">
         <img src="img/p70.jpg" alt="Philips Lint Remover" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Philips Lint Remover</h3>
@@ -132,7 +134,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B00E3862DE/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p528">
         <img src="img/p528.jpg" alt="Spotzero by Milton Spin Mop" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Spotzero by Milton Spin Mop</h3>
@@ -141,7 +143,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B01MA1JLOM/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p42">
         <img src="img/p42.jpg" alt="Mortein Mosquito Racquet" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Mortein Mosquito Racquet</h3>
@@ -150,7 +152,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B0CPXSRNC8/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p127">
         <img src="img/p127.jpg" alt="Wipro Rechargeable Emergency Light" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Wipro Rechargeable Emergency Light</h3>
@@ -159,7 +161,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B01HNTGOX2/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p24">
         <img src="img/p24.jpg" alt="IBELL Rechargeable Torch" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>IBELL Rechargeable Torch</h3>
@@ -173,7 +175,7 @@
   <section class="cat" id="personal-care">
     <h2>Personal Care</h2>
     <div class="grid">
-      <article class="card">
+      <article class="card" id="p90">
         <img src="img/p90.jpg" alt="Philips Hair Straightening Brush" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Philips Hair Straightening Brush</h3>
@@ -182,7 +184,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B07Q2ZM5LS/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p888">
         <img src="img/p888.jpg" alt="Lifelong Massage Gun" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Lifelong Massage Gun</h3>
@@ -196,7 +198,7 @@
   <section class="cat" id="tech">
     <h2>Tech</h2>
     <div class="grid">
-      <article class="card">
+      <article class="card" id="p40">
         <img src="img/p40.jpg" alt="Portronics Beem 440 Smart Projector" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Portronics Beem 440 Smart Projector</h3>
@@ -205,7 +207,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B0CQG7XMXC/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p58">
         <img src="img/p58.jpg" alt="Portronics Chicklet Foldable Keyboard" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Portronics Chicklet Foldable Keyboard</h3>
@@ -214,7 +216,7 @@
           <a class="buy" href="https://www.amazon.in/dp/B083KJ947V/?tag=thegadjets-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         </div>
       </article>
-      <article class="card">
+      <article class="card" id="p89">
         <img src="img/p89.jpg" alt="Ambrane 20000mAh Power Bank" loading="lazy" width="600" height="750">
         <div class="body">
           <h3>Ambrane 20000mAh Power Bank</h3>
