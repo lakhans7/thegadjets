@@ -1,0 +1,33 @@
+[
+  {"id": 46, "category": "Winter Essentials", "name": "Instant Water Heater Tap", "desc": "Fits on your kitchen or bathroom tap and gives warm water in about 3 seconds. A digital display shows the water temperature.", "good_for": "Cold winter mornings, washing utensils"},
+  {"id": 35, "category": "Winter Essentials", "name": "Handy Room Heater", "desc": "A compact heater that plugs straight into the wall socket. Set the temperature and timer on the digital panel.", "good_for": "Small bedrooms, study desks"},
+  {"id": 59, "category": "Winter Essentials", "name": "Silicone Moisturizing Socks", "desc": "Wear them overnight over a little cream to soften dry, cracked heels. Washable and reusable.", "good_for": "Cracked heels in winter"},
+  {"id": 11, "category": "Winter Essentials", "name": "Neck Massager", "desc": "A hands-free roller massager that sits around your neck and loosens stiff muscles after long hours at a desk.", "good_for": "Office workers, gifting parents"},
+
+  {"id": 49, "category": "Kitchen", "name": "Electric Steamer Cooker", "desc": "Steam eggs, momos, idli and vegetables in one go. Add water, switch on, and breakfast is ready in minutes.", "good_for": "Hostels, PGs, quick breakfasts"},
+  {"id": 7, "category": "Kitchen", "name": "Manual Fruit Juicer", "desc": "A hand-press juicer with no electricity or noise. It catches pulp and seeds and pours straight into a glass.", "good_for": "Fresh juice without a mixer"},
+  {"id": 13, "category": "Kitchen", "name": "Stretchable Silicone Bowl Covers", "desc": "Reusable lids that stretch to fit bowls, cups and even cut fruit, so you can stop using cling film.", "good_for": "Storing leftovers in the fridge"},
+  {"id": 107, "category": "Kitchen", "name": "Atta Mixer & Pasta Maker", "desc": "Kneads dough and presses out noodles or pasta in different shapes, so there's no sticky hands or rolling.", "good_for": "Families that make fresh roti dough daily"},
+  {"id": 106, "category": "Kitchen", "name": "Vegetable & Fruit Slicer", "desc": "A countertop slicer that makes even chips, slices and juliennes in seconds. Interchangeable blades.", "good_for": "Salads, fries, faster cooking prep"},
+  {"id": 84, "category": "Kitchen", "name": "Fruit & Vegetable Washer", "desc": "A small basin washer that swirls water to help rinse dirt and residue off fruit and vegetables.", "good_for": "Washing produce properly"},
+
+  {"id": 57, "category": "Home & Cleaning", "name": "Spinning Dust Cleaner Brush", "desc": "A battery-powered spinning duster that reaches fans, frames, shelves and corners without climbing a stool.", "good_for": "Fans, shelves, high corners"},
+  {"id": 70, "category": "Home & Cleaning", "name": "Lint Remover", "desc": "Takes fuzz and pilling off sweaters, shawls and sofa covers, so winter clothes look new again.", "good_for": "Woollens and sweaters"},
+  {"id": 87, "category": "Home & Cleaning", "name": "Door Bottom Guard", "desc": "A seal that slides under your door to keep out dust, insects, cold drafts and noise.", "good_for": "Dusty areas, winter drafts"},
+  {"id": 125, "category": "Home & Cleaning", "name": "Window Glass Cleaning Tool", "desc": "Cleans the outside of windows from inside, so you don't have to lean out or climb anything.", "good_for": "Flats and high-rise windows"},
+  {"id": 97, "category": "Home & Cleaning", "name": "Self-Adhesive Curtain Hooks", "desc": "Stick-on hooks that hold curtain rods without drilling. Good for rented homes.", "good_for": "Renters, quick setups"},
+  {"id": 39, "category": "Home & Cleaning", "name": "Portable Sewing Machine", "desc": "A handheld battery sewing machine for quick fixes: hems, loose buttons and torn seams.", "good_for": "Quick repairs at home"},
+
+  {"id": 43, "category": "Tech & Travel", "name": "Mini Photo Printer", "desc": "Print photos and stickers straight from your phone over Bluetooth, with no ink cartridges.", "good_for": "Journaling, gifts, scrapbooks"},
+  {"id": 40, "category": "Tech & Travel", "name": "Mini Android Projector", "desc": "A palm-sized projector with apps built in. Point it at a wall for a big-screen movie night anywhere.", "good_for": "Movie nights, travel"},
+  {"id": 26, "category": "Tech & Travel", "name": "Mini Camera", "desc": "A tiny HD camera that clips or sticks almost anywhere. Records on battery, no wires.", "good_for": "Rides, trips, home monitoring"},
+  {"id": 56, "category": "Tech & Travel", "name": "Solar Wireless Power Bank", "desc": "Charges from sunlight or the wall, and charges your phone with or without a cable.", "good_for": "Treks, travel, power cuts"},
+  {"id": 33, "category": "Tech & Travel", "name": "GPS Tracker", "desc": "A small tracker you can hide in a bike, car or bag to see its live location on your phone.", "good_for": "Vehicle security, luggage"},
+  {"id": 58, "category": "Tech & Travel", "name": "Mini Foldable Keyboard", "desc": "A Bluetooth keyboard that folds to pocket size and works with phones, tablets and laptops.", "good_for": "Working on the go"},
+  {"id": 121, "category": "Tech & Travel", "name": "Galaxy & Moon Projector Lamp", "desc": "Projects a moon or starry sky onto your walls and ceiling. A calm night light for any room.", "good_for": "Kids' rooms, gifting"},
+
+  {"id": 12, "category": "Car & Bike", "name": "Wireless Car Vacuum Cleaner", "desc": "A cordless handheld vacuum that picks up crumbs and dust from seats, mats and corners.", "good_for": "Keeping the car clean"},
+  {"id": 62, "category": "Car & Bike", "name": "Motorcycle Brake Lock", "desc": "Locks the brake lever so the bike can't be ridden away. A simple extra layer of security.", "good_for": "Two-wheeler owners"},
+  {"id": 157, "category": "Car & Bike", "name": "Car LED Interior Strip Light", "desc": "Adhesive LED strips that light up your car's interior and footwells.", "good_for": "Car styling, night visibility"},
+  {"id": 191, "category": "Car & Bike", "name": "Car Windshield Sun Umbrella", "desc": "Opens like an umbrella behind the windshield to block heat, and folds away into the glovebox.", "good_for": "Parking in the sun"}
+]
