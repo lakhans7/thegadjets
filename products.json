@@ -1,20 +1,208 @@
 [
-  {"id": 49, "category": "Kitchen", "name": "KENT Instant Egg Boiler", "asin": "B0791GQRPF", "_checked": "4.2★ ~48k ratings", "desc": "Boils up to 7 eggs hard, medium or soft, and switches itself off when done. No pot, no watching the stove.", "good_for": "Quick protein breakfasts, hostels"},
-  {"id": 106, "category": "Kitchen", "name": "Ganesh 14-in-1 Vegetable Slicer & Chopper", "asin": "B01BVDS1BE", "_checked": "4.0★ ~50k ratings, #1 Best Seller", "desc": "One tool with interchangeable blades for slicing, grating, dicing and chips. Cuts prep time in half.", "good_for": "Salads, daily sabzi prep"},
-  {"id": 439, "category": "Kitchen", "name": "AGARO Rechargeable Mini Chopper", "asin": "B0C897PVVM", "also_reels": [508], "_checked": "4.1–4.2★ ~10k ratings, #1 Best Seller", "desc": "Cordless, USB-charged chopper for garlic, ginger, onion and nuts. Press one button, done in 30 seconds.", "good_for": "Tadka prep without tears"},
-  {"id": 7, "category": "Kitchen", "name": "Ganesh Hand Press Juicer", "asin": "B01M0GLQ4L", "also_reels": [735], "_checked": "3.9★ ~15k ratings", "desc": "A steel-handle hand press for mosambi, orange, pomegranate and more. No electricity, easy to wash.", "good_for": "Fresh juice every morning"},
-  {"id": 107, "category": "Kitchen", "name": "KENT Atta & Bread Maker", "asin": "B072MMFJLJ", "_checked": "3.9★ ~3.9k ratings, #1 Best Seller in Bread Makers", "desc": "Kneads atta perfectly for rotis in minutes, and bakes bread too. Hands-free and mess-free.", "good_for": "Families that make roti daily"},
-
-  {"id": 70, "category": "Home & Cleaning", "name": "Philips Lint Remover", "asin": "B00E3862DE", "also_reels": [234], "_checked": "4.3★ ~140k ratings", "desc": "Removes fuzz and pilling from sweaters, shawls and sofa covers so winter clothes look new again.", "good_for": "Woollens and sweaters"},
-  {"id": 528, "category": "Home & Cleaning", "name": "Spotzero by Milton Spin Mop", "asin": "B01MA1JLOM", "_checked": "4.1★ ~63k ratings", "desc": "Spin-dry bucket mop with wheels: mop, spin, done. No bending, no wringing by hand.", "good_for": "Daily floor cleaning"},
-  {"id": 42, "category": "Home & Cleaning", "name": "Mortein Mosquito Racquet", "asin": "B0CPXSRNC8", "_checked": "3.9★ ~6.5k ratings, #1 Best Seller in Bug Zappers", "desc": "Rechargeable mosquito bat with LED light. Instant relief on evenings when coils and sprays aren't enough.", "good_for": "Mosquito-heavy evenings"},
-  {"id": 127, "category": "Home & Cleaning", "name": "Wipro Rechargeable Emergency Light", "asin": "B01HNTGOX2", "_checked": "4.2★ ~12k ratings", "desc": "Bright LED light that stays charged and switches on when the power goes. Hours of backup.", "good_for": "Power cuts, inverter-less homes"},
-  {"id": 24, "category": "Home & Cleaning", "name": "IBELL Rechargeable Torch", "asin": "B0FY5ZK467", "_checked": "4.6★ ~1.8k ratings", "desc": "Aluminium torch with zoom, 6 light modes and Type-C charging. Long throw for outdoors.", "good_for": "Night walks, travel, emergencies"},
-
-  {"id": 90, "category": "Personal Care", "name": "Philips Hair Straightening Brush", "asin": "B07Q2ZM5LS", "also_reels": [862], "_checked": "4.1★ ~41k ratings, 6k+ bought last month", "desc": "Brush your hair straight in about 5 minutes with less frizz. Heats up in under a minute.", "good_for": "Quick daily styling"},
-  {"id": 888, "category": "Personal Care", "name": "Lifelong Massage Gun", "asin": "B0C9DX5RFY", "_checked": "4.1★ ~2.9k ratings, 10k+ bought last month", "desc": "Percussion massager for neck, shoulders, back and legs. Relieves soreness after workouts or long desk days.", "good_for": "Gym-goers, desk workers"},
-
-  {"id": 40, "category": "Tech", "name": "Portronics Beem 440 Smart Projector", "asin": "B0CQG7XMXC", "_checked": "4.0★ ~1.3k ratings", "desc": "Smart projector with Netflix, Prime Video and Hotstar built in. Turn any wall into a big screen.", "good_for": "Movie nights at home"},
-  {"id": 58, "category": "Tech", "name": "Portronics Chicklet Foldable Keyboard", "asin": "B083KJ947V", "_checked": "4.0★ ~2.7k ratings", "desc": "Pocket-size Bluetooth keyboard that folds in three. Works with phones, tablets and laptops.", "good_for": "Working on the go"},
-  {"id": 89, "category": "Tech", "name": "Ambrane 20000mAh Power Bank", "asin": "B0FDKY6JDP", "_checked": "4.2★ ~3.2k ratings, #1 Best Seller", "desc": "Pocket-size 20000mAh with a built-in Type-C cable and 22.5W fast charging.", "good_for": "Travel, long days out"}
+ {
+  "id": 49,
+  "category": "Kitchen",
+  "name": "KENT Instant Egg Boiler",
+  "asin": "B0791GQRPF",
+  "_checked": "4.2★ ~48k ratings",
+  "desc": "Boils up to 7 eggs hard, medium or soft, and switches itself off when done. No pot, no watching the stove.",
+  "good_for": "Quick protein breakfasts, hostels"
+ },
+ {
+  "id": 106,
+  "category": "Kitchen",
+  "name": "Ganesh 14-in-1 Vegetable Slicer & Chopper",
+  "asin": "B01BVDS1BE",
+  "_checked": "4.0★ ~50k ratings, #1 Best Seller",
+  "desc": "One tool with interchangeable blades for slicing, grating, dicing and chips. Cuts prep time in half.",
+  "good_for": "Salads, daily sabzi prep"
+ },
+ {
+  "id": 439,
+  "category": "Kitchen",
+  "name": "AGARO Rechargeable Mini Chopper",
+  "asin": "B0C897PVVM",
+  "also_reels": [
+   216,
+   508,
+   689
+  ],
+  "_checked": "4.1–4.2★ ~10k ratings, #1 Best Seller",
+  "desc": "Cordless, USB-charged chopper for garlic, ginger, onion and nuts. Press one button, done in 30 seconds.",
+  "good_for": "Tadka prep without tears"
+ },
+ {
+  "id": 7,
+  "category": "Kitchen",
+  "name": "Ganesh Hand Press Juicer",
+  "asin": "B01M0GLQ4L",
+  "also_reels": [
+   150,
+   735,
+   810
+  ],
+  "_checked": "3.9★ ~15k ratings",
+  "desc": "A steel-handle hand press for mosambi, orange, pomegranate and more. No electricity, easy to wash.",
+  "good_for": "Fresh juice every morning"
+ },
+ {
+  "id": 107,
+  "category": "Kitchen",
+  "name": "KENT Atta & Bread Maker",
+  "asin": "B072MMFJLJ",
+  "_checked": "3.9★ ~3.9k ratings, #1 Best Seller in Bread Makers",
+  "desc": "Kneads atta perfectly for rotis in minutes, and bakes bread too. Hands-free and mess-free.",
+  "good_for": "Families that make roti daily"
+ },
+ {
+  "id": 70,
+  "category": "Home & Cleaning",
+  "name": "Philips Lint Remover",
+  "asin": "B00E3862DE",
+  "also_reels": [
+   234,
+   461,
+   831,
+   949
+  ],
+  "_checked": "4.3★ ~140k ratings",
+  "desc": "Removes fuzz and pilling from sweaters, shawls and sofa covers so winter clothes look new again.",
+  "good_for": "Woollens and sweaters"
+ },
+ {
+  "id": 528,
+  "category": "Home & Cleaning",
+  "name": "Spotzero by Milton Spin Mop",
+  "asin": "B01MA1JLOM",
+  "_checked": "4.1★ ~63k ratings",
+  "desc": "Spin-dry bucket mop with wheels: mop, spin, done. No bending, no wringing by hand.",
+  "good_for": "Daily floor cleaning"
+ },
+ {
+  "id": 42,
+  "category": "Home & Cleaning",
+  "name": "Mortein Mosquito Racquet",
+  "asin": "B0CPXSRNC8",
+  "_checked": "3.9★ ~6.5k ratings, #1 Best Seller in Bug Zappers",
+  "desc": "Rechargeable mosquito bat with LED light. Instant relief on evenings when coils and sprays aren't enough.",
+  "good_for": "Mosquito-heavy evenings"
+ },
+ {
+  "id": 127,
+  "category": "Home & Cleaning",
+  "name": "Wipro Rechargeable Emergency Light",
+  "asin": "B01HNTGOX2",
+  "_checked": "4.2★ ~12k ratings",
+  "desc": "Bright LED light that stays charged and switches on when the power goes. Hours of backup.",
+  "good_for": "Power cuts, inverter-less homes"
+ },
+ {
+  "id": 24,
+  "category": "Home & Cleaning",
+  "name": "IBELL Rechargeable Torch",
+  "asin": "B0FY5ZK467",
+  "_checked": "4.6★ ~1.8k ratings",
+  "desc": "Aluminium torch with zoom, 6 light modes and Type-C charging. Long throw for outdoors.",
+  "good_for": "Night walks, travel, emergencies",
+  "also_reels": [
+   154,
+   549
+  ]
+ },
+ {
+  "id": 90,
+  "category": "Personal Care",
+  "name": "Philips Hair Straightening Brush",
+  "asin": "B07Q2ZM5LS",
+  "also_reels": [
+   235,
+   703,
+   862,
+   1008
+  ],
+  "_checked": "4.1★ ~41k ratings, 6k+ bought last month",
+  "desc": "Brush your hair straight in about 5 minutes with less frizz. Heats up in under a minute.",
+  "good_for": "Quick daily styling"
+ },
+ {
+  "id": 888,
+  "category": "Personal Care",
+  "name": "Lifelong Massage Gun",
+  "asin": "B0C9DX5RFY",
+  "_checked": "4.1★ ~2.9k ratings, 10k+ bought last month",
+  "desc": "Percussion massager for neck, shoulders, back and legs. Relieves soreness after workouts or long desk days.",
+  "good_for": "Gym-goers, desk workers"
+ },
+ {
+  "id": 40,
+  "category": "Tech",
+  "name": "Portronics Beem 440 Smart Projector",
+  "asin": "B0CQG7XMXC",
+  "_checked": "4.0★ ~1.3k ratings",
+  "desc": "Smart projector with Netflix, Prime Video and Hotstar built in. Turn any wall into a big screen.",
+  "good_for": "Movie nights at home"
+ },
+ {
+  "id": 58,
+  "category": "Tech",
+  "name": "Portronics Chicklet Foldable Keyboard",
+  "asin": "B083KJ947V",
+  "_checked": "4.0★ ~2.7k ratings",
+  "desc": "Pocket-size Bluetooth keyboard that folds in three. Works with phones, tablets and laptops.",
+  "good_for": "Working on the go"
+ },
+ {
+  "id": 89,
+  "category": "Tech",
+  "name": "Ambrane 20000mAh Power Bank",
+  "asin": "B0FDKY6JDP",
+  "_checked": "4.2★ ~3.2k ratings, #1 Best Seller",
+  "desc": "Pocket-size 20000mAh with a built-in Type-C cable and 22.5W fast charging.",
+  "good_for": "Travel, long days out"
+ },
+ {
+  "id": 88,
+  "category": "Home & Cleaning",
+  "name": "ColorCoral Cleaning Gel (2 Pack)",
+  "asin": "B0D33W49M8",
+  "_checked": "4.2★ ~5.3k ratings",
+  "desc": "Press it into keyboards, car vents and cup holders and lift the dust out of places a cloth can't reach. Reusable.",
+  "good_for": "Car interiors, laptops, remotes"
+ },
+ {
+  "id": 676,
+  "category": "Home & Cleaning",
+  "name": "Plantex 3 Step Foldable Steel Ladder",
+  "asin": "B09SWN4J3Q",
+  "_checked": "4.4★ ~14.8k ratings",
+  "desc": "Wide anti-skid steps and a steel frame that folds flat. Reach top shelves, fans and lofts safely instead of balancing on a chair.",
+  "good_for": "Cleaning fans, lofts, top shelves"
+ },
+ {
+  "id": 9,
+  "category": "Home & Cleaning",
+  "name": "Classic Foldable Mosquito Net (King Size)",
+  "asin": "B00JD8EA1U",
+  "_checked": "4.2★ ~52k ratings, best seller",
+  "desc": "Pops open over the bed in seconds and folds back into a flat ring. No nails, no strings, no coil smoke.",
+  "good_for": "Bedrooms, kids, travel"
+ },
+ {
+  "id": 531,
+  "category": "Home & Cleaning",
+  "name": "Story@Home Extendable Tension Curtain Rod",
+  "asin": "B07Q1RT8M1",
+  "_checked": "4.0★ ~4.1k ratings",
+  "desc": "Twist to extend and it holds itself between two walls with spring tension: no drilling. Works for curtains, wardrobes and drying clothes.",
+  "good_for": "Rented homes, bathrooms, wardrobes"
+ },
+ {
+  "id": 131,
+  "category": "Home & Cleaning",
+  "name": "THORQUE Drain Unblocker Spring (3 m)",
+  "asin": "B0CGNLYWY8",
+  "_checked": "3.9★ ~1.8k ratings",
+  "desc": "A flexible steel spring with a claw that goes down the drain and pulls out hair and gunk. Clears a blocked sink without calling a plumber.",
+  "good_for": "Bathroom drains, kitchen sinks"
+ }
 ]
